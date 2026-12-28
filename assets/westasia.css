@@ -471,3 +471,29 @@ main .inf-net,main .inf-network{display:none}
 @media(min-width:900px){
  header.inf-mobile-header .inf-mobile-toggle,header.inf-mobile-header .inf-mobile-panel{display:none!important}
 }
+
+/* WestAsia fix 2026-12-28: country images served from live network assets + visible entity links */
+img[src$="assets/countries/uae.webp"]{content:url("https://middleeastagent.com/assets/countries/uae.webp")}
+img[src$="assets/countries/saudi-arabia.webp"]{content:url("https://middleeastagent.com/assets/countries/saudi-arabia.webp")}
+img[src$="assets/countries/qatar.webp"]{content:url("https://middleeastagent.com/assets/countries/qatar.webp")}
+img[src$="assets/countries/kuwait.webp"]{content:url("https://middleeastagent.com/assets/countries/kuwait.webp")}
+img[src$="assets/countries/bahrain.webp"]{content:url("https://middleeastagent.com/assets/countries/bahrain.webp")}
+img[src$="assets/countries/oman.webp"]{content:url("https://middleeastagent.com/assets/countries/oman.webp")}
+img[src$="assets/countries/egypt.webp"]{content:url("https://middleeastagent.com/assets/countries/egypt.webp")}
+img[src$="assets/countries/jordan.webp"]{content:url("https://middleeastagent.com/assets/countries/jordan.webp")}
+img[src$="assets/countries/lebanon.webp"]{content:url("https://middleeastagent.com/assets/countries/lebanon.webp")}
+img[src$="assets/countries/iraq.webp"]{content:url("https://middleeastagent.com/assets/countries/iraq.webp")}
+img[src$="assets/countries/turkey.webp"]{content:url("https://middleeastagent.com/assets/countries/turkey.webp")}
+img[src$="assets/countries/morocco.webp"]{content:url("https://middleeastagent.com/assets/countries/morocco.webp")}
+table td a{color:#0b4fd6!important;text-decoration:underline!important;text-underline-offset:2px;font-weight:700;display:inline-block;padding:9px 12px;margin:3px 2px;border:1.5px solid #0b4fd6;border-radius:999px;background:#eaf1ff;line-height:1.2;min-height:20px}
+table td a:active,table td a:hover{background:#0b4fd6;color:#fff!important}
+a[href="iran.html"][style],a[href="israel.html"][style],a[href="palestine.html"][style],a[href="syria.html"][style],a[href="yemen.html"][style],a[href="cyprus.html"][style],a[href="armenia.html"][style],a[href="azerbaijan.html"][style],a[href="georgia.html"][style]{display:block;min-height:110px;background-size:cover!important;background-position:center!important;color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.75)}
+a[href="iran.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/North_of_Tehran_Skyline_view.jpg?width=800")!important}
+a[href="israel.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Dome_of_the_Rock_seen_from_the_Mount_of_Olives_(12395649153)_(cropped).jpg?width=800")!important}
+a[href="palestine.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Palestine_Medical_Complex_002.jpg?width=800")!important}
+a[href="syria.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Damascus_Azem_Palace_reception_hall_(qa%27a)_5104.jpg?width=800")!important}
+a[href="yemen.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27a_(2286825748).jpg?width=800")!important}
+a[href="cyprus.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Nicosia%27s_skyline_2024.jpg?width=800")!important}
+a[href="armenia.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Ararat_and_the_Yerevan_skyline_(June_2018).jpg?width=800")!important}
+a[href="azerbaijan.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Baku_city_at_night.jpg?width=800")!important}
+a[href="georgia.html"][style]{background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url("https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg?width=800")!important}
