@@ -1,6 +1,6 @@
 
 (function(){var el=document.getElementById('reviews-board');if(!el)return;var countries=el.dataset.countries.split(',');
-fetch('reviews-board.json').then(function(r){return r.json()}).then(function(d){
+fetch('/reviews-board.json').then(function(r){return r.json()}).then(function(d){
 var cs=document.createElement('select');cs.setAttribute('aria-label','Country');countries.forEach(function(c){var o=document.createElement('option');o.value=c;o.textContent=d[c].name;cs.appendChild(o)});
 var ts=document.createElement('select');ts.setAttribute('aria-label','Topic');
 function topics(){ts.innerHTML='';Object.keys(d[cs.value].topics).forEach(function(t){var o=document.createElement('option');o.value=t;o.textContent=t.replace(/-/g,' ');ts.appendChild(o)})}
