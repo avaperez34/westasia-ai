@@ -560,3 +560,5 @@ body :where(blockquote){background:#101010!important;color:#e6e6e6!important;bor
 body :focus-visible{outline:2px solid #ffffff!important;outline-offset:2px!important}
 body ::selection{background:#c0c6ce!important;color:#000000!important}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body *,body *::before,body *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+/* Black-design pill contrast: data/meta pills dark bg, light text */
+body :where(.data-meta span,.meta span){background:#1a1a1a!important;color:#e8ecf1!important;border:1px solid #454545!important}
