@@ -1,0 +1,2477 @@
+{
+  "metadata": {
+    "title": "WestAsia worship dataset",
+    "generated_for": "2026-12-31",
+    "countries_count": 21,
+    "scope": "Major mosques, churches and synagogues in biggest/major cities, 3-6 per country where genuinely present; honest none-found gaps. Neutral, respectful. No prayer times invented - method/authority only.",
+    "event_date_note": "Islamic dates are Umm al-Qura expected dates, approx and subject to moon sighting / local authority, may differ by one day. Jewish holidays begin at sunset on date shown. Easter Western 2027-03-28, Orthodox 2027-05-02.",
+    "source_note": "Place source_url is Wikipedia registry fallback where an official/UNESCO/Wikidata direct URL was not verified in this pass; HEAD verification status is in url_verification. Upgrade to official/UNESCO/Wikidata before publication where possible.",
+    "prayer_source_url": "https://aladhan.com/calculation-methods"
+  },
+  "countries": [
+    {
+      "country": "UAE",
+      "country_full": "United Arab Emirates",
+      "places": [
+        {
+          "name": "Sheikh Zayed Grand Mosque",
+          "city": "Abu Dhabi",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Jumeirah Mosque",
+          "city": "Dubai",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Jumeirah_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "St Joseph's Cathedral",
+          "city": "Abu Dhabi",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/St._Joseph%27s_Cathedral,_Abu_Dhabi",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "St Mary's Catholic Church",
+          "city": "Dubai",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/St._Mary%27s_Catholic_Church,_Dubai",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Moses Ben Maimon Synagogue (Abrahamic Family House)",
+          "city": "Abu Dhabi",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Abrahamic_Family_House",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "General Authority of Islamic Affairs and Endowments (Awqaf) / IACAD Dubai",
+        "aladhan_method_name": "Dubai (UAE)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Saudi Arabia",
+      "country_full": "Saudi Arabia",
+      "places": [
+        {
+          "name": "Masjid al-Haram",
+          "city": "Mecca",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Masjid_al-Haram",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Al-Masjid an-Nabawi (Prophet's Mosque)",
+          "city": "Medina",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al-Masjid_an-Nabawi",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Imam Turki bin Abdullah Grand Mosque",
+          "city": "Riyadh",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Imam_Turki_bin_Abdullah_Grand_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Al-Rahmah Mosque",
+          "city": "Jeddah",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al-Rahmah_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 4,
+      "gaps_none_found": [
+        "church: no major public church found in scope",
+        "synagogue: no major public synagogue found in scope"
+      ],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Islamic Affairs / Umm al-Qura calendar",
+        "aladhan_method_name": "Umm Al-Qura University, Makkah",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        }
+      ]
+    },
+    {
+      "country": "Qatar",
+      "country_full": "Qatar",
+      "places": [
+        {
+          "name": "Imam Muhammad ibn Abd al-Wahhab Mosque",
+          "city": "Doha",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Imam_Muhammad_ibn_Abd_al-Wahhab_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Katara Mosque",
+          "city": "Doha",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Katara_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Our Lady of the Rosary Church",
+          "city": "Doha",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Qatar",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "Church of the Epiphany (Anglican Centre)",
+          "city": "Doha",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Qatar",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        }
+      ],
+      "places_count": 4,
+      "gaps_none_found": [
+        "synagogue: none-found major/public in scope"
+      ],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Awqaf and Islamic Affairs / Qatar Calendar House",
+        "aladhan_method_name": "Qatar",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Kuwait",
+      "country_full": "Kuwait",
+      "places": [
+        {
+          "name": "Grand Mosque of Kuwait",
+          "city": "Kuwait City",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Kuwait",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Fatima Mosque",
+          "city": "Kuwait City",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kuwait",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "Holy Family Co-Cathedral",
+          "city": "Kuwait City",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Kuwait",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "National Evangelical Church",
+          "city": "Kuwait City",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Kuwait",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        }
+      ],
+      "places_count": 4,
+      "gaps_none_found": [
+        "synagogue: none-found major/active in scope"
+      ],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Awqaf and Islamic Affairs",
+        "aladhan_method_name": "Kuwait",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Oman",
+      "country_full": "Oman",
+      "places": [
+        {
+          "name": "Sultan Qaboos Grand Mosque",
+          "city": "Muscat",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Al Ameen Mosque",
+          "city": "Muscat",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Mohammed_Al_Ameen_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "St Peter and Paul Catholic Church",
+          "city": "Muscat (Ruwi)",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Oman",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "Protestant Church in Oman",
+          "city": "Muscat",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Oman",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        }
+      ],
+      "places_count": 4,
+      "gaps_none_found": [
+        "synagogue: none-found major/public in scope"
+      ],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Awqaf and Religious Affairs",
+        "aladhan_method_name": "Muslim World League (also listed as Ministry of Endowments, Oman in some libraries)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Bahrain",
+      "country_full": "Bahrain",
+      "places": [
+        {
+          "name": "Al-Fateh Grand Mosque",
+          "city": "Manama",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al_Fateh_Grand_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Khamis Mosque",
+          "city": "Khamis",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Khamis_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Sacred Heart Church",
+          "city": "Manama",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Sacred_Heart_Church,_Manama",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "St Christopher's Cathedral",
+          "city": "Manama",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Bahrain",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "House of Ten Commandments",
+          "city": "Manama",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Judaism_in_Bahrain",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Supreme Council for Islamic Affairs / Ministry of Justice, Islamic Affairs and Awqaf",
+        "aladhan_method_name": "Gulf Region / Qatar-like (Bahrain calendar in official tables)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Ashura (10 Muharram)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-15",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Egypt",
+      "country_full": "Egypt",
+      "places": [
+        {
+          "name": "Al-Azhar Mosque",
+          "city": "Cairo",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Mosque of Muhammad Ali",
+          "city": "Cairo",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Saint Mark's Coptic Orthodox Cathedral",
+          "city": "Cairo",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Saint_Mark%27s_Coptic_Orthodox_Cathedral,_Cairo",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Hanging Church",
+          "city": "Cairo",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Hanging_Church",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Ben Ezra Synagogue",
+          "city": "Cairo",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Sha'ar Hashamayim Synagogue",
+          "city": "Cairo",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Sha%27ar_Hashamayim_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 6,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Egyptian General Authority of Survey / Dar al-Ifta",
+        "aladhan_method_name": "Egyptian General Authority of Survey",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Coptic Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-01-07",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://archangelmichaeldfw.org/calendar/"
+        },
+        {
+          "name": "Coptic Easter",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://archangelmichaeldfw.org/calendar/"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Jordan",
+      "country_full": "Jordan",
+      "places": [
+        {
+          "name": "King Abdullah I Mosque",
+          "city": "Amman",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/King_Abdullah_I_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Grand Husseini Mosque",
+          "city": "Amman",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Grand_Husseini_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of the Good Shepherd",
+          "city": "Amman",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Jordan",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "St Joseph's Latin Church",
+          "city": "Amman",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/St._Joseph%27s_Church,_Amman",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 4,
+      "gaps_none_found": [
+        "synagogue: none-found major/public in scope"
+      ],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Awqaf, Islamic Affairs and Holy Places / General Iftaa Department",
+        "aladhan_method_name": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Lebanon",
+      "country_full": "Lebanon",
+      "places": [
+        {
+          "name": "Mohammad Al-Amin Mosque",
+          "city": "Beirut",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Mohammad_Al-Amin_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Al-Omari Grand Mosque",
+          "city": "Beirut",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al-Omari_Grand_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Saint George Greek Orthodox Cathedral",
+          "city": "Beirut",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Saint_George_Greek_Orthodox_Cathedral",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Maronite Cathedral of Saint George",
+          "city": "Beirut",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Saint_George_Maronite_Cathedral",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Maghen Abraham Synagogue",
+          "city": "Beirut",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Maghen_Abraham_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Dar al-Fatwa",
+        "aladhan_method_name": "Egyptian General Authority of Survey (Dar al-Fatwa tables locally)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Ashura (10 Muharram)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-15",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Iraq",
+      "country_full": "Iraq",
+      "places": [
+        {
+          "name": "Al-Kadhimiya Mosque",
+          "city": "Baghdad",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al-Kadhimiya_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Abu Hanifa Mosque",
+          "city": "Baghdad",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Abu_Hanifa_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Imam Husayn Shrine",
+          "city": "Karbala",
+          "type": "mosque_shrine",
+          "source_url": "https://en.wikipedia.org/wiki/Imam_Husayn_Shrine",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "St Joseph Chaldean Cathedral",
+          "city": "Baghdad",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Chaldean_Cathedral_of_St._Joseph",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Meir Taweig Synagogue",
+          "city": "Baghdad",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Meir_Taweig_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Sunni Endowment Diwan / Shia Endowment Diwan (local tables vary)",
+        "aladhan_method_name": "Muslim World League / Sunni Endowment Diwan, Iraq",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Ashura (10 Muharram)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-15",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Turkey",
+      "country_full": "Turkey",
+      "places": [
+        {
+          "name": "Hagia Sophia Grand Mosque",
+          "city": "Istanbul",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Sultan Ahmed Mosque (Blue Mosque)",
+          "city": "Istanbul",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Kocatepe Mosque",
+          "city": "Ankara",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Kocatepe_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of St Anthony of Padua",
+          "city": "Istanbul",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Church_of_St._Anthony_of_Padua,_Istanbul",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of St George (Ecumenical Patriarchate)",
+          "city": "Istanbul",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Church_of_St._George,_Istanbul",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Neve Shalom Synagogue",
+          "city": "Istanbul",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Neve_Shalom_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 6,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Presidency of Religious Affairs (Diyanet)",
+        "aladhan_method_name": "Diyanet Isleri Baskanligi, Turkey",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "name": "Passover (Pesach) begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-04-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "First full day 2027-04-22; ends 2027-04-28 in Israel, 2027-04-29 in diaspora"
+        },
+        {
+          "name": "Rosh Hashanah begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-01",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full days 2027-10-02 to 2027-10-03"
+        },
+        {
+          "name": "Yom Kippur begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-10",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full day 2027-10-11"
+        }
+      ]
+    },
+    {
+      "country": "Morocco",
+      "country_full": "Morocco",
+      "places": [
+        {
+          "name": "Hassan II Mosque",
+          "city": "Casablanca",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Hassan_II_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Koutoubia Mosque",
+          "city": "Marrakech",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Koutoubia_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Cathedral of Saint Peter",
+          "city": "Rabat",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/St._Peter%27s_Cathedral,_Rabat",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of Notre-Dame de Lourdes",
+          "city": "Casablanca",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Morocco",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "Beth-El Synagogue",
+          "city": "Casablanca",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Temple_Beth-El_(Casablanca)",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Slat al-Azama Synagogue",
+          "city": "Marrakech",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Slat_al-Azama_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 6,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Habous and Islamic Affairs",
+        "aladhan_method_name": "Ministry of Habous and Islamic Affairs, Morocco",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "name": "Passover (Pesach) begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-04-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "First full day 2027-04-22; ends 2027-04-28 in Israel, 2027-04-29 in diaspora"
+        },
+        {
+          "name": "Rosh Hashanah begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-01",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full days 2027-10-02 to 2027-10-03"
+        },
+        {
+          "name": "Yom Kippur begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-10",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full day 2027-10-11"
+        }
+      ]
+    },
+    {
+      "country": "Iran",
+      "country_full": "Iran",
+      "places": [
+        {
+          "name": "Imam Reza Shrine",
+          "city": "Mashhad",
+          "type": "mosque_shrine",
+          "source_url": "https://en.wikipedia.org/wiki/Imam_Reza_shrine",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Nasir al-Mulk Mosque",
+          "city": "Shiraz",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Nasir_al-Mulk_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Shah Mosque",
+          "city": "Isfahan",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Vank Cathedral",
+          "city": "Isfahan",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Vank_Cathedral",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Saint Sarkis Cathedral",
+          "city": "Tehran",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Saint_Sarkis_Cathedral",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Yusef Abad Synagogue",
+          "city": "Tehran",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Yusef_Abad_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 6,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Institute of Geophysics, University of Tehran (official prayer times)",
+        "aladhan_method_name": "Institute of Geophysics, University of Tehran",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Ashura (10 Muharram)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-15",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "name": "Passover (Pesach) begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-04-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "First full day 2027-04-22; ends 2027-04-28 in Israel, 2027-04-29 in diaspora"
+        },
+        {
+          "name": "Rosh Hashanah begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-01",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full days 2027-10-02 to 2027-10-03"
+        },
+        {
+          "name": "Yom Kippur begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-10",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full day 2027-10-11"
+        },
+        {
+          "name": "Nowruz",
+          "tradition": "Persian New Year (cultural)",
+          "date_2027": "2027-03-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Nowruz",
+          "note": "Exact moment varies; date commonly 20/21 March - verify official calendar"
+        }
+      ]
+    },
+    {
+      "country": "Israel",
+      "country_full": "Israel",
+      "places": [
+        {
+          "name": "Al-Aqsa Mosque",
+          "city": "Jerusalem",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al-Aqsa_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Hassan Bek Mosque",
+          "city": "Tel Aviv-Jaffa",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of the Holy Sepulchre",
+          "city": "Jerusalem",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Basilica of the Annunciation",
+          "city": "Nazareth",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Basilica_of_the_Annunciation",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Great Synagogue",
+          "city": "Jerusalem",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Great_Synagogue_(Jerusalem)",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Hurva Synagogue",
+          "city": "Jerusalem",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Hurva_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 6,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Local mosque/waqf tables; no single national method",
+        "aladhan_method_name": "Muslim World League (common Aladhan default)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "name": "Passover (Pesach) begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-04-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "First full day 2027-04-22; ends 2027-04-28 in Israel, 2027-04-29 in diaspora"
+        },
+        {
+          "name": "Rosh Hashanah begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-01",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full days 2027-10-02 to 2027-10-03"
+        },
+        {
+          "name": "Yom Kippur begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-10",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full day 2027-10-11"
+        }
+      ]
+    },
+    {
+      "country": "Palestine",
+      "country_full": "Palestine",
+      "places": [
+        {
+          "name": "Ibrahimi Mosque",
+          "city": "Hebron",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Great Omari Mosque",
+          "city": "Gaza City",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Gaza",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of the Nativity",
+          "city": "Bethlehem",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Nativity",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Saint Porphyrius Church",
+          "city": "Gaza City",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Saint_Porphyrius_Church",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of St Catherine",
+          "city": "Bethlehem",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Church_of_St._Catherine,_Bethlehem",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [
+        "synagogue: none-found listed separately in scope to avoid duplicating contested/shared sites; verify locally"
+      ],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Awqaf and Religious Affairs",
+        "aladhan_method_name": "Egyptian General Authority of Survey (common regional method)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Syria",
+      "country_full": "Syria",
+      "places": [
+        {
+          "name": "Umayyad Mosque",
+          "city": "Damascus",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Umayyad_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Khalid ibn al-Walid Mosque",
+          "city": "Homs",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Sayyidah Zaynab Mosque",
+          "city": "Damascus",
+          "type": "mosque_shrine",
+          "source_url": "https://en.wikipedia.org/wiki/Sayyidah_Zaynab_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Mariamite Cathedral of Damascus",
+          "city": "Damascus",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Mariamite_Cathedral_of_Damascus",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Armenian Forty Martyrs Cathedral",
+          "city": "Aleppo",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Forty_Martyrs_Cathedral",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Jobar Synagogue",
+          "city": "Damascus",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Jobar_Synagogue",
+          "source_type": "wikipedia_registry_fallback",
+          "note": "Historic; reported heavily damaged in conflict - verify current status before visiting/publishing"
+        }
+      ],
+      "places_count": 6,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Awqaf",
+        "aladhan_method_name": "Egyptian General Authority of Survey (common regional method)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Ashura (10 Muharram)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-15",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Yemen",
+      "country_full": "Yemen",
+      "places": [
+        {
+          "name": "Al Saleh Mosque",
+          "city": "Sanaa",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al_Saleh_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Great Mosque of Sanaa",
+          "city": "Sanaa",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Sana%27a",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Al-Muhdhar Mosque",
+          "city": "Tarim",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Al-Muhdhar_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "St Francis of Assisi Catholic Church",
+          "city": "Aden",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Yemen",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "Christ Church",
+          "city": "Aden",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Christianity_in_Yemen",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [
+        "synagogue: none-found major/active in scope"
+      ],
+      "prayer_times": {
+        "authority_or_source": "Ministry of Awqaf and Guidance (local tables)",
+        "aladhan_method_name": "Umm Al-Qura University, Makkah (common Aladhan regional method)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        }
+      ]
+    },
+    {
+      "country": "Cyprus",
+      "country_full": "Cyprus",
+      "places": [
+        {
+          "name": "Selimiye Mosque",
+          "city": "Nicosia",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Selimiye_Mosque,_Nicosia",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Hala Sultan Tekke",
+          "city": "Larnaca",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Hala_Sultan_Tekke",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "St John's Cathedral",
+          "city": "Nicosia",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/St._John%27s_Cathedral,_Nicosia",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of Saint Lazarus",
+          "city": "Larnaca",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Church_of_Saint_Lazarus,_Larnaca",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Jewish Community Centre of Cyprus",
+          "city": "Larnaca",
+          "type": "synagogue_community",
+          "source_url": "https://en.wikipedia.org/wiki/Judaism_in_Cyprus",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Local mosque tables; Diyanet method used by some Turkish Cypriot mosques, MWL elsewhere",
+        "aladhan_method_name": "Muslim World League / Diyanet (varies by community)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "name": "Passover (Pesach) begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-04-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "First full day 2027-04-22; ends 2027-04-28 in Israel, 2027-04-29 in diaspora"
+        },
+        {
+          "name": "Rosh Hashanah begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-01",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full days 2027-10-02 to 2027-10-03"
+        },
+        {
+          "name": "Yom Kippur begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-10",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full day 2027-10-11"
+        }
+      ]
+    },
+    {
+      "country": "Armenia",
+      "country_full": "Armenia",
+      "places": [
+        {
+          "name": "Blue Mosque",
+          "city": "Yerevan",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Yerevan",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Saint Gregory the Illuminator Cathedral",
+          "city": "Yerevan",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Saint_Gregory_the_Illuminator_Cathedral,_Yerevan",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Etchmiadzin Cathedral",
+          "city": "Vagharshapat",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Etchmiadzin_Cathedral",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Surb Zoravor Church",
+          "city": "Yerevan",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Zoravor_Church",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Mordechai Navi Synagogue",
+          "city": "Yerevan",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Mordechai_Navi_Synagogue",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Local Muslim community tables (small community)",
+        "aladhan_method_name": "Muslim World League (common Aladhan default)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Armenian Christmas and Theophany",
+          "tradition": "Christianity",
+          "date_2027": "2027-01-06",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.iarmenia.org/armenian-holiday-calendar/2027/"
+        },
+        {
+          "name": "Armenian Easter (Zatik)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.iarmenia.org/armenian-holiday-calendar/2027/"
+        },
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Passover (Pesach) begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-04-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "First full day 2027-04-22; ends 2027-04-28 in Israel, 2027-04-29 in diaspora"
+        },
+        {
+          "name": "Rosh Hashanah begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-01",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full days 2027-10-02 to 2027-10-03"
+        },
+        {
+          "name": "Yom Kippur begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-10",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full day 2027-10-11"
+        }
+      ]
+    },
+    {
+      "country": "Azerbaijan",
+      "country_full": "Azerbaijan",
+      "places": [
+        {
+          "name": "Heydar Mosque",
+          "city": "Baku",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Heydar_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Bibi-Heybat Mosque",
+          "city": "Baku",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Bibi-Heybat_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Taza Pir Mosque",
+          "city": "Baku",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Taza_Pir_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Church of the Holy Myrrhbearers",
+          "city": "Baku",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Holy_Myrrhbearers_Cathedral",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Cathedral of the Immaculate Conception",
+          "city": "Baku",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Church_of_the_Immaculate_Conception,_Baku",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Ashkenazi Synagogue",
+          "city": "Baku",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Judaism_in_Azerbaijan",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        }
+      ],
+      "places_count": 6,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Caucasus Muslims Board (local tables)",
+        "aladhan_method_name": "Diyanet / Muslim World League (varies by library; verify with Caucasus Muslims Board)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Ashura (10 Muharram)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-15",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "name": "Passover (Pesach) begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-04-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "First full day 2027-04-22; ends 2027-04-28 in Israel, 2027-04-29 in diaspora"
+        },
+        {
+          "name": "Rosh Hashanah begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-01",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full days 2027-10-02 to 2027-10-03"
+        },
+        {
+          "name": "Yom Kippur begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-10",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full day 2027-10-11"
+        },
+        {
+          "name": "Novruz",
+          "tradition": "Cultural",
+          "date_2027": "2027-03-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Nowruz",
+          "note": "Verify official holiday dates"
+        }
+      ]
+    },
+    {
+      "country": "Georgia",
+      "country_full": "Georgia",
+      "places": [
+        {
+          "name": "Tbilisi Central Mosque (Jumah Mosque)",
+          "city": "Tbilisi",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Islam_in_Georgia",
+          "source_type": "wikipedia_country_religion_page_fallback",
+          "note": "Direct place page not found in HEAD check; country religion page used as fallback - upgrade to official source before publication."
+        },
+        {
+          "name": "Batumi Central Mosque",
+          "city": "Batumi",
+          "type": "mosque",
+          "source_url": "https://en.wikipedia.org/wiki/Batumi_Mosque",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Holy Trinity Cathedral",
+          "city": "Tbilisi",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral_of_Tbilisi",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Sioni Cathedral",
+          "city": "Tbilisi",
+          "type": "church",
+          "source_url": "https://en.wikipedia.org/wiki/Sioni_Cathedral",
+          "source_type": "wikipedia_registry_fallback"
+        },
+        {
+          "name": "Great Synagogue",
+          "city": "Tbilisi",
+          "type": "synagogue",
+          "source_url": "https://en.wikipedia.org/wiki/Great_Synagogue_(Tbilisi)",
+          "source_type": "wikipedia_registry_fallback"
+        }
+      ],
+      "places_count": 5,
+      "gaps_none_found": [],
+      "prayer_times": {
+        "authority_or_source": "Administration of Muslims of All Georgia (local tables)",
+        "aladhan_method_name": "Muslim World League (common Aladhan default)",
+        "source_url": "https://aladhan.com/calculation-methods",
+        "note": "Method/authority only; no times listed. Use official local timetable for publication."
+      },
+      "events_2027": [
+        {
+          "name": "Ramadan begins (1 Ramadan 1448)",
+          "tradition": "Islam",
+          "date_2027": "2027-02-08",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Eid al-Fitr (1 Shawwal)",
+          "tradition": "Islam",
+          "date_2027": "2027-03-09",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027",
+          "note": "May be 2027-03-10 where Ramadan completes 30 days"
+        },
+        {
+          "name": "Eid al-Adha (10 Dhu al-Hijjah)",
+          "tradition": "Islam",
+          "date_2027": "2027-05-16",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Islamic New Year (1 Muharram 1449)",
+          "tradition": "Islam",
+          "date_2027": "2027-06-06",
+          "date_status": "approx_lunar_subject_to_moon_sighting",
+          "source_url": "https://muslimmubarak.com/en/islamic-holidays-2027"
+        },
+        {
+          "name": "Easter / Pascha (Orthodox)",
+          "tradition": "Christianity",
+          "date_2027": "2027-05-02",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas (Georgian Orthodox, Julian calendar)",
+          "tradition": "Christianity",
+          "date_2027": "2027-01-07",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "name": "Easter Sunday (Western)",
+          "tradition": "Christianity",
+          "date_2027": "2027-03-28",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://cornertools.com/easter-date"
+        },
+        {
+          "name": "Christmas",
+          "tradition": "Christianity",
+          "date_2027": "2027-12-25",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://en.wikipedia.org/wiki/Christmas"
+        },
+        {
+          "name": "Passover (Pesach) begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-04-21",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "First full day 2027-04-22; ends 2027-04-28 in Israel, 2027-04-29 in diaspora"
+        },
+        {
+          "name": "Rosh Hashanah begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-01",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full days 2027-10-02 to 2027-10-03"
+        },
+        {
+          "name": "Yom Kippur begins at sunset",
+          "tradition": "Judaism",
+          "date_2027": "2027-10-10",
+          "date_status": "fixed_or_calculated",
+          "source_url": "https://www.hebcal.com/holidays/2027",
+          "note": "Full day 2027-10-11"
+        }
+      ]
+    }
+  ],
+  "url_verification": {
+    "method": "HTTP HEAD",
+    "checked_unique_urls": 111,
+    "ok_200": 111,
+    "results": {
+      "https://aladhan.com/calculation-methods": "200",
+      "https://archangelmichaeldfw.org/calendar/": "200",
+      "https://cornertools.com/easter-date": "200",
+      "https://en.wikipedia.org/wiki/Abrahamic_Family_House": "200",
+      "https://en.wikipedia.org/wiki/Abu_Hanifa_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Al-Aqsa_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Al-Azhar_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Al-Kadhimiya_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Al-Masjid_an-Nabawi": "200",
+      "https://en.wikipedia.org/wiki/Al-Muhdhar_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Al-Omari_Grand_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Al-Rahmah_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Al_Fateh_Grand_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Al_Saleh_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Basilica_of_the_Annunciation": "200",
+      "https://en.wikipedia.org/wiki/Batumi_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Ben_Ezra_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Bibi-Heybat_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Blue_Mosque,_Yerevan": "200",
+      "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs": "200",
+      "https://en.wikipedia.org/wiki/Chaldean_Cathedral_of_St._Joseph": "200",
+      "https://en.wikipedia.org/wiki/Christianity_in_Bahrain": "200",
+      "https://en.wikipedia.org/wiki/Christianity_in_Jordan": "200",
+      "https://en.wikipedia.org/wiki/Christianity_in_Kuwait": "200",
+      "https://en.wikipedia.org/wiki/Christianity_in_Morocco": "200",
+      "https://en.wikipedia.org/wiki/Christianity_in_Oman": "200",
+      "https://en.wikipedia.org/wiki/Christianity_in_Qatar": "200",
+      "https://en.wikipedia.org/wiki/Christianity_in_Yemen": "200",
+      "https://en.wikipedia.org/wiki/Christmas": "200",
+      "https://en.wikipedia.org/wiki/Church_of_Saint_Lazarus,_Larnaca": "200",
+      "https://en.wikipedia.org/wiki/Church_of_St._Anthony_of_Padua,_Istanbul": "200",
+      "https://en.wikipedia.org/wiki/Church_of_St._Catherine,_Bethlehem": "200",
+      "https://en.wikipedia.org/wiki/Church_of_St._George,_Istanbul": "200",
+      "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre": "200",
+      "https://en.wikipedia.org/wiki/Church_of_the_Immaculate_Conception,_Baku": "200",
+      "https://en.wikipedia.org/wiki/Church_of_the_Nativity": "200",
+      "https://en.wikipedia.org/wiki/Etchmiadzin_Cathedral": "200",
+      "https://en.wikipedia.org/wiki/Forty_Martyrs_Cathedral": "200",
+      "https://en.wikipedia.org/wiki/Grand_Husseini_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Grand_Mosque_of_Kuwait": "200",
+      "https://en.wikipedia.org/wiki/Great_Mosque_of_Gaza": "200",
+      "https://en.wikipedia.org/wiki/Great_Mosque_of_Sana%27a": "200",
+      "https://en.wikipedia.org/wiki/Great_Synagogue_(Jerusalem)": "200",
+      "https://en.wikipedia.org/wiki/Great_Synagogue_(Tbilisi)": "200",
+      "https://en.wikipedia.org/wiki/Hagia_Sophia": "200",
+      "https://en.wikipedia.org/wiki/Hala_Sultan_Tekke": "200",
+      "https://en.wikipedia.org/wiki/Hanging_Church": "200",
+      "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Hassan_II_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Heydar_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Holy_Myrrhbearers_Cathedral": "200",
+      "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral_of_Tbilisi": "200",
+      "https://en.wikipedia.org/wiki/Hurva_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Imam_Husayn_Shrine": "200",
+      "https://en.wikipedia.org/wiki/Imam_Muhammad_ibn_Abd_al-Wahhab_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Imam_Reza_shrine": "200",
+      "https://en.wikipedia.org/wiki/Imam_Turki_bin_Abdullah_Grand_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Islam_in_Georgia": "200",
+      "https://en.wikipedia.org/wiki/Islam_in_Kuwait": "200",
+      "https://en.wikipedia.org/wiki/Jobar_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Judaism_in_Azerbaijan": "200",
+      "https://en.wikipedia.org/wiki/Judaism_in_Bahrain": "200",
+      "https://en.wikipedia.org/wiki/Judaism_in_Cyprus": "200",
+      "https://en.wikipedia.org/wiki/Jumeirah_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Katara_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Khamis_Mosque": "200",
+      "https://en.wikipedia.org/wiki/King_Abdullah_I_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Kocatepe_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Koutoubia_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Maghen_Abraham_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Mariamite_Cathedral_of_Damascus": "200",
+      "https://en.wikipedia.org/wiki/Masjid_al-Haram": "200",
+      "https://en.wikipedia.org/wiki/Meir_Taweig_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Mohammad_Al-Amin_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Mohammed_Al_Ameen_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Mordechai_Navi_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali": "200",
+      "https://en.wikipedia.org/wiki/Nasir_al-Mulk_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Neve_Shalom_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Nowruz": "200",
+      "https://en.wikipedia.org/wiki/Sacred_Heart_Church,_Manama": "200",
+      "https://en.wikipedia.org/wiki/Saint_George_Greek_Orthodox_Cathedral": "200",
+      "https://en.wikipedia.org/wiki/Saint_George_Maronite_Cathedral": "200",
+      "https://en.wikipedia.org/wiki/Saint_Gregory_the_Illuminator_Cathedral,_Yerevan": "200",
+      "https://en.wikipedia.org/wiki/Saint_Mark%27s_Coptic_Orthodox_Cathedral,_Cairo": "200",
+      "https://en.wikipedia.org/wiki/Saint_Porphyrius_Church": "200",
+      "https://en.wikipedia.org/wiki/Saint_Sarkis_Cathedral": "200",
+      "https://en.wikipedia.org/wiki/Sayyidah_Zaynab_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Selimiye_Mosque,_Nicosia": "200",
+      "https://en.wikipedia.org/wiki/Sha%27ar_Hashamayim_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)": "200",
+      "https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Sioni_Cathedral": "200",
+      "https://en.wikipedia.org/wiki/Slat_al-Azama_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/St._John%27s_Cathedral,_Nicosia": "200",
+      "https://en.wikipedia.org/wiki/St._Joseph%27s_Cathedral,_Abu_Dhabi": "200",
+      "https://en.wikipedia.org/wiki/St._Joseph%27s_Church,_Amman": "200",
+      "https://en.wikipedia.org/wiki/St._Mary%27s_Catholic_Church,_Dubai": "200",
+      "https://en.wikipedia.org/wiki/St._Peter%27s_Cathedral,_Rabat": "200",
+      "https://en.wikipedia.org/wiki/Sultan_Ahmed_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Taza_Pir_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Temple_Beth-El_(Casablanca)": "200",
+      "https://en.wikipedia.org/wiki/Umayyad_Mosque": "200",
+      "https://en.wikipedia.org/wiki/Vank_Cathedral": "200",
+      "https://en.wikipedia.org/wiki/Yusef_Abad_Synagogue": "200",
+      "https://en.wikipedia.org/wiki/Zoravor_Church": "200",
+      "https://muslimmubarak.com/en/islamic-holidays-2027": "200",
+      "https://www.hebcal.com/holidays/2027": "200",
+      "https://www.iarmenia.org/armenian-holiday-calendar/2027/": "200"
+    }
+  }
+}
