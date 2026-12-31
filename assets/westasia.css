@@ -506,3 +506,9 @@ select option{color:#0b1f4b;background:#fff;font-weight:500}
 
 /* nw-compact-css: compact scrolling news box */
 .nw{max-width:1100px;margin:10px auto;padding:12px 14px;background:#0b1f4b;color:#fff;border-radius:14px;box-sizing:border-box}.nw h2{font-size:18px;margin:0}.nw>p{color:#dbe4f0;font-size:13px;margin:3px 0 8px}.nw-grid{display:block;max-height:180px;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:thin}.nw-card{background:#fff;color:#0b1f4b;border-radius:10px;padding:8px 10px;margin:0 0 6px}.nw-card h3{font-size:14px;margin:2px 0}.nw-card p{display:none}.nw small{color:#64748b;font-size:11px}@media(max-width:640px){.nw-grid{max-height:160px}}
+
+/* Ghost logo (Perez) — black/silver/white, light float animation */
+@keyframes ghostFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-3px) rotate(2deg)}}
+.brand-logo,.iaw-logo-svg,.ghost-logo,.brand img[src*="logo.svg"],.brand img[src*="ghost"],img[src*="mark.svg"]{animation:ghostFloat 3.2s ease-in-out infinite;will-change:transform}
+.brand-logo,.ghost-logo{width:44px!important;height:36px!important;object-fit:cover;border-radius:10px;background:#000;flex:none}
+@media (prefers-reduced-motion:reduce){.brand-logo,.iaw-logo-svg,.ghost-logo,.brand img{animation:none!important}}
