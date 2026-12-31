@@ -100,6 +100,29 @@ def new_blurb(blurb, count):
     return f"{count} listed {noun} · {blurb}"
 
 
+INTRO_RE = re.compile(r"(\d+)( named [^<]*? places in )")
+
+
+def sync_intro(country, topic, check=False):
+    """Keep a topic page's 'N named ... places in X' intro = entity rows."""
+    path = os.path.join(ROOT, f"{country}-{topic}.html")
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        html = fh.read()
+    count = count_entities(html, topic)
+    m = INTRO_RE.search(html)
+    if not m or int(m.group(1)) == count:
+        return []
+    new_html = INTRO_RE.sub(f"{count}\\2", html, count=1)
+    assert new_html.count("G-BYF78C2JVQ") == html.count("G-BYF78C2JVQ")
+    if not check:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(new_html)
+    return [(f"{country}-{topic}.html intro", count,
+             m.group(0), f"{count}{m.group(2)}")]
+
+
 def sync_country(country, check=False):
     path = os.path.join(ROOT, f"{country}.html")
     with open(path, encoding="utf-8") as fh:
@@ -143,6 +166,10 @@ def main():
     check = "--check" in sys.argv
     total = 0
     for country in COUNTRIES:
+        for topic in TOPICS:
+            for href, count, old, new in sync_intro(country, topic, check):
+                total += 1
+                print(f"{href}: rows={count} | {old!r} -> {new!r}")
         for href, count, old, new in sync_country(country, check=check):
             total += 1
             print(f"{href}: rows={count} | {old!r} -> {new!r}")
