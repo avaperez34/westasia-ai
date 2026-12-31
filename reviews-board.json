@@ -12289,26 +12289,188 @@
    ],
    "robotics": [
     {
-     "name": "German Protestant Institute of Archaeology",
-     "detail": "Jerusalem*",
-     "url": "https://www.deiahl.de/",
-     "source": "Official website verified 2026-12-28"
+     "name": "XTEND",
+     "detail": "Tel Aviv · Autonomous drone systems",
+     "url": "https://xtend.me/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Roboteam",
+     "detail": "Petah Tikva · Tactical ground robots",
+     "url": "https://robo-team.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "BionicHIVE",
+     "detail": "Sderot · Warehouse robots",
+     "url": "https://bionichive.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Caja Robotics",
+     "detail": "Binyamina · Warehouse automation",
+     "url": "https://cajarobotics.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Percepto",
+     "detail": "Modi'in · Autonomous inspection drones",
+     "url": "https://percepto.co/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Ecoppia",
+     "detail": "Herzliya · Solar-panel cleaning robots",
+     "url": "https://ecoppia.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Maytronics",
+     "detail": "Kibbutz Yizre'el · Pool-cleaning robots",
+     "url": "https://maytronics.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Tevel",
+     "detail": "Gedera · Fruit-picking drones",
+     "url": "https://tevel-tech.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Bluewhite",
+     "detail": "Tel Aviv · Autonomous farming",
+     "url": "https://bluewhite.ai/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Momentis Surgical",
+     "detail": "Or Yehuda · Surgical robotics",
+     "url": "https://momentissurgical.com/",
+     "source": "Official website verified 2026-12-31"
     }
    ],
    "embodied-ai": [
     {
-     "name": "German Protestant Institute of Archaeology",
-     "detail": "Jerusalem*",
-     "url": "https://www.deiahl.de/",
-     "source": "Official website verified 2026-12-28"
+     "name": "Mentee Robotics",
+     "detail": "Herzliya · Humanoid robot",
+     "url": "https://menteebot.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Mobileye",
+     "detail": "Jerusalem · Autonomous driving / ADAS",
+     "url": "https://mobileye.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Intuition Robotics",
+     "detail": "Ramat Gan · Companion robot (ElliQ)",
+     "url": "https://intuitionrobotics.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Decart",
+     "detail": "Tel Aviv · Real-time generative AI / world models",
+     "url": "https://decart.ai/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Pickommerce",
+     "detail": "Petah Tikva · Warehouse picking robots",
+     "url": "https://pickommerce.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "MOV.AI",
+     "detail": "Tel Aviv · Robot fleet software",
+     "url": "https://mov.ai/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Hailo",
+     "detail": "Tel Aviv · Edge AI processors",
+     "url": "https://hailo.ai/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Elmo Motion Control",
+     "detail": "Petah Tikva · Motion control",
+     "url": "https://elmomc.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Inuitive",
+     "detail": "Ra'anana · Vision processors",
+     "url": "https://inuitive-tech.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Roboteam",
+     "detail": "Petah Tikva · Tactical ground robots",
+     "url": "https://robo-team.com/",
+     "source": "Official website verified 2026-12-31"
     }
    ],
    "sovereign-ai": [
     {
-     "name": "German Protestant Institute of Archaeology",
-     "detail": "Jerusalem*",
-     "url": "https://www.deiahl.de/",
-     "source": "Official website verified 2026-12-28"
+     "name": "AI21 Labs",
+     "detail": "Tel Aviv · Foundation models / enterprise AI",
+     "url": "https://ai21.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Decart",
+     "detail": "Tel Aviv · Real-time generative AI / world models",
+     "url": "https://decart.ai/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Lightricks",
+     "detail": "Jerusalem · Generative AI for creators",
+     "url": "https://lightricks.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Mobileye",
+     "detail": "Jerusalem · Autonomous driving / ADAS",
+     "url": "https://mobileye.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Hailo",
+     "detail": "Tel Aviv · Edge AI processors",
+     "url": "https://hailo.ai/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Run:ai",
+     "detail": "Tel Aviv · GPU orchestration (now NVIDIA)",
+     "url": "https://run.ai/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Dataloop",
+     "detail": "Herzliya · AI data platform (now Dell)",
+     "url": "https://dataloop.ai/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Aidoc",
+     "detail": "Tel Aviv · Clinical / radiology AI",
+     "url": "https://aidoc.com/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Innoviz",
+     "detail": "Rosh HaAyin · LiDAR / perception",
+     "url": "https://innoviz.tech/",
+     "source": "Official website verified 2026-12-31"
+    },
+    {
+     "name": "Israel Innovation Authority",
+     "detail": "Jerusalem · Public innovation authority (government agency)",
+     "url": "https://innovationisrael.org.il/en/",
+     "source": "Official website verified 2026-12-31"
     }
    ],
    "lab-diamonds": [
