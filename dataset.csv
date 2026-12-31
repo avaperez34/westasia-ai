@@ -1,0 +1,22 @@
+country,population_2025,capital,currency,official_languages,world_bank_source,cia_world_factbook_source,last_checked
+United Arab Emirates,11513149,Abu Dhabi,UAE dirham (AED),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AE,https://www.cia.gov/the-world-factbook/countries/united-arab-emirates/,2026-12-31
+Saudi Arabia,36973555,Riyadh,Saudi riyal (SAR),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SA,https://www.cia.gov/the-world-factbook/countries/saudi-arabia/,2026-12-31
+Qatar,2873401,Doha,Qatari riyal (QAR),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=QA,https://www.cia.gov/the-world-factbook/countries/qatar/,2026-12-31
+Kuwait,4865298,Kuwait City,Kuwaiti dinar (KWD),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=KW,https://www.cia.gov/the-world-factbook/countries/kuwait/,2026-12-31
+Bahrain,1603260,Manama,Bahraini dinar (BHD),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BH,https://www.cia.gov/the-world-factbook/countries/bahrain/,2026-12-31
+Oman,5494691,Muscat,Omani rial (OMR),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=OM,https://www.cia.gov/the-world-factbook/countries/oman/,2026-12-31
+Egypt,118365995,Cairo,Egyptian pound (EGP),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=EG,https://www.cia.gov/the-world-factbook/countries/egypt/,2026-12-31
+Jordan,11520684,Amman,Jordanian dinar (JOD),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JO,https://www.cia.gov/the-world-factbook/countries/jordan/,2026-12-31
+Lebanon,5849421,Beirut,Lebanese pound (LBP),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=LB,https://www.cia.gov/the-world-factbook/countries/lebanon/,2026-12-31
+Iraq,47020774,Baghdad,Iraqi dinar (IQD),"Arabic, Kurdish",https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IQ,https://www.cia.gov/the-world-factbook/countries/iraq/,2026-12-31
+Turkey,85878556,Ankara,Turkish lira (TRY),Turkish,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=TR,https://www.cia.gov/the-world-factbook/countries/turkey/,2026-12-31
+Morocco,38430770,Rabat,Moroccan dirham (MAD),"Arabic, Tamazight",https://data.worldbank.org/indicator/SP.POP.TOTL?locations=MA,https://www.cia.gov/the-world-factbook/countries/morocco/,2026-12-31
+Iran,92417681,Tehran,Iranian rial (IRR),Persian,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IR,https://www.cia.gov/the-world-factbook/countries/iran/,2026-12-31
+Israel,10122800,Jerusalem*,New Israeli shekel (ILS),Hebrew,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IL,https://www.cia.gov/the-world-factbook/countries/israel/,2026-12-31
+Palestine,5413596,Ramallah*,"No national currency (ILS, JOD, EGP in use)",Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PS,https://www.cia.gov/the-world-factbook/countries/west-bank/,2026-12-31
+Syria,25731836,Damascus,Syrian pound (SYP),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=SY,https://www.cia.gov/the-world-factbook/countries/syria/,2026-12-31
+Yemen,41773878,Sanaa*,Yemeni rial (YER),Arabic,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=YE,https://www.cia.gov/the-world-factbook/countries/yemen/,2026-12-31
+Cyprus,1370754,Nicosia*,Euro (EUR),"Greek, Turkish",https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CY,https://www.cia.gov/the-world-factbook/countries/cyprus/,2026-12-31
+Armenia,3086600,Yerevan,Armenian dram (AMD),Armenian,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AM,https://www.cia.gov/the-world-factbook/countries/armenia/,2026-12-31
+Azerbaijan,10243620,Baku,Azerbaijani manat (AZN),Azerbaijani,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AZ,https://www.cia.gov/the-world-factbook/countries/azerbaijan/,2026-12-31
+Georgia,3935766,Tbilisi,Georgian lari (GEL),Georgian,https://data.worldbank.org/indicator/SP.POP.TOTL?locations=GE,https://www.cia.gov/the-world-factbook/countries/georgia/,2026-12-31
